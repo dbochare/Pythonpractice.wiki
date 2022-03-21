@@ -1,4 +1,4 @@
-#** Comments in Python**
+**# Comments in Python**
 
 There are two types of comments available in Python:
 
@@ -6,4 +6,21 @@ First one is single line comment which starts with ‘#’ symbol and extends ti
 
 Second one is multi line comment which starts with ''' or """ and ends with ''' or """ respectively. This type of comment is mainly used for documentation purpose.
 
-Comments can be used to explain code, make the code more readable, prevent execution when testing code.
+Comments can be used to explain code, make the code more readable, prevent execution when testing code.   
+
+## **Literal Constants**  
+An example of a literal constant is a number like 5, 1.23, or a string like 'This is a string' or "It's a string!".
+
+It is called a literal because it is literal - you use its value literally. The number 2 always represents itself and nothing else - it is a constant because its value cannot be changed. Hence, all these are referred to as literal constants.   
+
+**Numbers**  
+
+Numbers are mainly of two types - integers and floats.
+
+An example of an integer is 2 which is just a whole number.
+
+Examples of floating point numbers (or floats for short) are 3.23 and 52.3E-4. The E notation indicates powers of 10. In this case, 52.3E-4 means 52.3 * 10^-4^   
+
+**Strings**  
+
+A string is a sequence of characters. Strings are basically just a bunch of words.
