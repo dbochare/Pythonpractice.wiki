@@ -23,4 +23,6 @@ Examples of floating point numbers (or floats for short) are 3.23 and 52.3E-4. T
 
 **Strings**  
 
-A string is a sequence of characters. Strings are basically just a bunch of words.
+A string is a sequence of characters. Strings are basically just a bunch of words. Strings in python are surrounded by either single quotation marks, or double quotation marks.
+
+e.g. 'hello', "hello"
