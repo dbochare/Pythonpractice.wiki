@@ -13,6 +13,21 @@ An example of a literal constant is a number like 5, 1.23, or a string like 'Thi
 
 It is called a literal because it is literal - you use its value literally. The number 2 always represents itself and nothing else - it is a constant because its value cannot be changed. Hence, all these are referred to as literal constants.   
 
+### Variable and its dimensions   
+Variables are like containers for data (i.e. they hold the data) and the value of the variable can vary throughout the program.
+
+In Python, the datatype of a variable is decided automatically at the time of execution based on the value assigned to it. This is called as dynamic typing.
+A variable will have a name, value, type and it will occupy memory. Apart from these, it has two more dimensions – scope and lifetime. Thus we can say that any variable will have the following six dimensions.   
+1. Name:- Identifies the variable   
+2. Datatype:- Determines the type, memory required and the operations that can be performed on it.
+3. Address:- Specifies where it is stored in memory
+4. Value:- Data held by the variable   
+5. Lifetime:- Specifies how long it will be stored in memory   
+6. Scope:- Specifies where in the program it can be accessed   
+
+
+
+
 **Numbers**  
 
 Numbers are mainly of two types - integers and floats.
