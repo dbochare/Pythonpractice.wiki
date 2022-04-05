@@ -13,6 +13,20 @@ An example of a literal constant is a number like 5, 1.23, or a string like 'Thi
 
 It is called a literal because it is literal - you use its value literally. The number 2 always represents itself and nothing else - it is a constant because its value cannot be changed. Hence, all these are referred to as literal constants.   
 
+**Numbers**  
+
+Numbers are mainly of two types - integers and floats.
+
+An example of an integer is 2 which is just a whole number.
+
+Examples of floating point numbers (or floats for short) are 3.23 and 52.3E-4. The E notation indicates powers of 10. In this case, 52.3E-4 means 52.3 * 10^-4^   
+
+**Strings**  
+
+A string is a sequence of characters. Strings are basically just a bunch of words. Strings in python are surrounded by either single quotation marks, or double quotation marks.
+
+e.g. 'hello', "hello"
+
 ### Variable and its dimensions   
 Variables are like containers for data (i.e. they hold the data) and the value of the variable can vary throughout the program.
 
@@ -28,16 +42,3 @@ A variable will have a name, value, type and it will occupy memory. Apart from t
 
 
 
-**Numbers**  
-
-Numbers are mainly of two types - integers and floats.
-
-An example of an integer is 2 which is just a whole number.
-
-Examples of floating point numbers (or floats for short) are 3.23 and 52.3E-4. The E notation indicates powers of 10. In this case, 52.3E-4 means 52.3 * 10^-4^   
-
-**Strings**  
-
-A string is a sequence of characters. Strings are basically just a bunch of words. Strings in python are surrounded by either single quotation marks, or double quotation marks.
-
-e.g. 'hello', "hello"
